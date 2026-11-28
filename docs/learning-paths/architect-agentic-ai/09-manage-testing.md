@@ -36,7 +36,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This module aligns to the **Deploy AI-powered business solutions** domain (40-45%). It maps to the
+This module aligns to the **Deploy AI-powered business solutions** domain (20-25%). It maps to the
 "Manage testing of AI-powered business solutions" objective and its sub-bullets: process metrics,
 validation criteria, prompt validation, end-to-end multi-app test scenarios, and Copilot-assisted test
 generation. AB-100 routinely tests test-strategy decisions, so practice picking the right metric for a

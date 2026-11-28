@@ -28,14 +28,14 @@ The course slide deck is generated from HTML source files via Node, not authored
 
 ## Course structure (4 hours)
 
-Microsoft publishes **three** AB-100 domains (Plan 25-30%, Design 25-30%, Deploy 40-45%). Tim deliberately splits Deploy into two course hours for pacing -- hour 3 for implementation/operations, hour 4 for security/governance. Both halves cover the same Microsoft "Deploy" domain; do not "fix" this to match Microsoft's split. Canonical domain weights live in `docs/ab100-exam-objectives.md`.
+Microsoft publishes **three** AB-100 domains (Plan 35-40%, Design 30-35%, Deploy 20-25% as of the 2026-11-16 update). Tim deliberately splits Deploy into two course hours for pacing -- hour 3 for implementation/operations, hour 4 for security/governance. Both halves cover the same Microsoft "Deploy" domain; do not "fix" this to match Microsoft's split. Canonical domain weights live in `docs/ab100-exam-objectives.md`.
 
-| Hour | Theme                    | AB-100 Domain                                   |
-| ---- | ------------------------ | ----------------------------------------------- |
-| 1    | Plan AI Solutions        | Plan AI-powered business solutions (25-30%)     |
-| 2    | Design AI Solutions      | Design AI-powered business solutions (25-30%)   |
-| 3    | Deploy AI Solutions      | Deploy -- implementation & operations (~20-25%) |
-| 4    | Security & Exam Mastery  | Deploy -- security & governance (~20-25%)       |
+| Hour | Theme                   | AB-100 Domain                                          |
+| ---- | ----------------------- | ------------------------------------------------------ |
+| 1    | Plan AI Solutions       | Plan AI-powered business solutions (35-40%)            |
+| 2    | Design AI Solutions     | Design AI-powered business solutions (30-35%)          |
+| 3    | Deploy AI Solutions     | Deploy -- implementation & operations (part of 20-25%) |
+| 4    | Security & Exam Mastery | Deploy -- security & governance (part of 20-25%)       |
 
 ## POC stack (`src/`)
 

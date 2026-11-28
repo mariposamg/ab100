@@ -28,18 +28,23 @@ of the following prerequisite certifications on your Microsoft Learn profile
 **before** the AB-100 certification can be issued. Scheduling the exam does not
 require the prerequisite, but earning the certification does:
 
-- Microsoft Certified: Dynamics 365 Business Central Developer Associate
-- Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate
-- Microsoft Certified: Dynamics 365 Customer Experience Analyst Associate
-- Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate
-- Microsoft Certified: Dynamics 365 Field Service Functional Consultant Associate
-- Microsoft Certified: Dynamics 365 Finance Functional Consultant Associate
-- Microsoft Certified: Dynamics 365 Supply Chain Management Functional Consultant Associate
-- Microsoft Certified: Dynamics 365: Finance and Operations Apps Developer Associate
-- Microsoft Certified: Power Platform Functional Consultant Associate
-- Microsoft Certified: Power Platform Developer Associate
-- Microsoft Certified: Power Automate RPA Developer Associate
-- Microsoft Certified: Azure AI Engineer Associate
+- MB-330, Microsoft Certified: Dynamics 365 Supply Chain Management Functional Consultant Associate
+- PL-400, Microsoft Certified: Power Platform Developer Associate
+- MB-230, Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate
+- MB-310, Microsoft Certified: Dynamics 365 Finance Functional Consultant Associate
+- MB-500, Microsoft Certified: Dynamics 365: Finance and Operations Apps Developer Associate
+- MB-800, Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate
+- MB-820, Microsoft Certified: Dynamics 365 Business Central Developer Associate
+- AI-300, Microsoft Certified: Machine Learning Operations Engineer Associate
+- AI-103, Microsoft Certified: Azure AI Apps and Agents Developer Associate
+- AB-620, Microsoft Certified: AI Agent Builder Associate
+- AB-210, Microsoft Certified: Dynamics 365 Sales AI Consultant Associate
+- AB-410, Microsoft Certified: Intelligent Applications Builder Associate
+- AB-250, Microsoft Certified: Dynamics 365 Contact Center AI Engineer Associate
+
+List as of 2026-11-28. The exam details page also lists MB-280 and PL-200; see the
+discrepancy note in [`ab100-exam-objectives.md`](ab100-exam-objectives.md#prerequisites).
+Azure AI Engineer Associate (AI-102) is **NO LONGER** on the list.
 
 Source:
 [AB-100 certification overview](https://learn.microsoft.com/credentials/certifications/agentic-ai-business-solutions-architect/).

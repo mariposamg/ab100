@@ -49,7 +49,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This is the central **Design AI-powered business solutions** module (Design domain, 25-30%). It covers the
+This is the central **Design AI-powered business solutions** module (Design domain, 30-35%). It covers the
 design surfaces tested heavily on AB-100: task, autonomous, and prompt-driven agent patterns in
 *Microsoft Copilot Studio*; Dynamics 365 Customer Service, Sales, and Contact Center customization; and the
 "Apply the Microsoft Power Platform Well-Architected Framework to intelligent application workloads"

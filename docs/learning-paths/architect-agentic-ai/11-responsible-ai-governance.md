@@ -40,7 +40,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This module aligns to the **Deploy AI-powered business solutions** domain (40-45%) and is the primary
+This module aligns to the **Deploy AI-powered business solutions** domain (20-25%) and is the primary
 source for the security and governance half of Deploy that Tim teaches in course hour 4. It covers the
 "Review solution for adherence to responsible AI principles", prompt-manipulation mitigation, data residency
 and movement, audit trails, and access controls for grounding data and model tuning. Pair with module 10

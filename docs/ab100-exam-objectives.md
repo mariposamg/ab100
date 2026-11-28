@@ -1,7 +1,7 @@
 # AB-100 Exam Objectives -- Agentic AI Business Solutions Architect
 
 > Source of truth: Microsoft Learn study guide for Exam AB-100.
-> Last synced: 2026-07-09 (skills measured as of 2026-07-22)
+> Last synced: 2026-11-28 (skills measured as of 2026-11-16)
 
 This document is the canonical, verbatim snapshot of the Microsoft Learn skills-measured
 list for Exam AB-100. It is generated from the official study guide and certification pages
@@ -15,16 +15,16 @@ at the bottom.
 | --- | --- |
 | Exam code | AB-100 |
 | Exam title | Agentic AI Business Solutions Architect |
-| Certification awarded | Microsoft Certified: Agentic AI Business Solutions Architect |
+| Certification awarded | Microsoft Certified: Agentic AI Business Solutions Architect Expert |
 | Level | Advanced (Expert) |
 | Role | Solution Architect |
 | Subject | Artificial intelligence |
 | Products | Dynamics 365, Microsoft Copilot, Microsoft Power Platform |
 | Renewal frequency | 12 months (free online assessment on Microsoft Learn) |
 | Passing score | 700 / 1000 |
-| Languages at launch | English (other languages approximately eight weeks after the English version is updated) |
-| Prerequisite | At least one of 14 qualifying associate-level certifications (see Prerequisites section) |
-| Practice assessment | Not currently available; typically published within eight weeks of GA |
+| Languages | English, Arabic (Saudi Arabia), Japanese, Chinese (Simplified), Chinese (Traditional), Korean, German, French, Indonesian (Indonesia), Italian, Portuguese (Brazil), Russian, Spanish. Localized versions are updated approximately eight weeks after the English version. If your language is unavailable, you can request an additional 30 minutes. |
+| Prerequisite | At least one of 13 qualifying associate-level certifications (see Prerequisites section) |
+| Practice assessment | Available on AI Skills Navigator (sign-in required): <http://aka.ms/AB100-PA> |
 
 Microsoft does not publish an official exam length, question count, item format list, or
 price inside the study guide and certification pages. Candidates should confirm those
@@ -34,9 +34,9 @@ values on the exam registration page at Pearson VUE when scheduling.
 
 | Domain | Weight |
 | --- | --- |
-| Plan AI-powered business solutions | 25-30% |
-| Design AI-powered business solutions | 25-30% |
-| Deploy AI-powered business solutions | 40-45% |
+| Plan AI-powered business solutions | 35-40% |
+| Design AI-powered business solutions | 30-35% |
+| Deploy AI-powered business solutions | 20-25% |
 
 Note on wording: Microsoft Learn uses an en dash in the weight ranges. This document uses
 double hyphens (`--`) in prose and plain hyphens (`-`) inside numeric ranges to stay in
@@ -60,7 +60,7 @@ challenges.
 - Proficiency in working with agents created by using Copilot Studio, AI prompts, Microsoft Foundry, and working knowledge of multiple language models to create intelligent solutions.
 - Proficiency in adopting frameworks and delivering measurable outcomes aligned with enterprise success metrics and architecture patterns.
 - Expertise in working with open standards and protocols, including Agent2Agent (A2A) and Model Context Protocol (MCP).
-- Expertise in responsible AI practices, helping to ensure compliance and advocating for the Microsoft responsible AI guidelines.
+- Expertise in responsible AI practices, helping to ensure compliance and advocating for the Microsoft Responsible AI Standard.
 - Strong leadership in orchestrating AI features in Microsoft business applications to optimize operations and unlock growth opportunities.
 - Skills in securing AI models and data workflows, including detecting and resolving vulnerabilities, enforcing data residency and access controls, safeguarding model tuning, tracking changes, maintaining audit trails, and defending against prompt manipulation.
 - Experience in monitoring agent performance and interpreting telemetry data to help ensure reliability, optimize behavior, and drive continuous improvement.
@@ -89,7 +89,7 @@ solutions.
 - The bullets that follow each of the skills measured are intended to illustrate how we are assessing that skill. Related topics may be covered in the exam.
 - Most questions cover features that are general availability (GA). The exam may contain questions on Preview features if those features are commonly used.
 
-## Domain 1: Plan AI-powered business solutions (25-30%)
+## Domain 1: Plan AI-powered business solutions (35-40%)
 
 ### Subdomain 1.1: Analyze requirements for AI-powered business solutions
 
@@ -103,7 +103,7 @@ solutions.
 - Design the strategy for building AI and agents in business solutions
 - Design a multi-agent solution by using platforms such as Microsoft 365 Copilot, Copilot Studio, and Microsoft Foundry
 - Develop the use cases for prebuilt agents in the solution
-- Define the solution rules and constraints when building AI components with Copilot Studio, Microsoft Foundry and Foundry Tools
+- Define the solution rules and constraints when building AI components with Copilot Studio, Microsoft Foundry and Microsoft Foundry Tools
 - Determine the use of generative AI and knowledge sources in agents built with Copilot Studio
 - Determine when to build custom agents or extend Microsoft 365 Copilot
 - Determine when custom AI models should be created
@@ -120,7 +120,7 @@ solutions.
 - Analyze whether to build, buy, or extend AI components for business solutions
 - Implement a model router to intelligently route requests to the most suitable model
 
-## Domain 2: Design AI-powered business solutions (25-30%)
+## Domain 2: Design AI-powered business solutions (30-35%)
 
 ### Subdomain 2.1: Design AI and agents for business solutions
 
@@ -131,13 +131,13 @@ solutions.
 - Design task agents
 - Design autonomous agents
 - Design prompt and response agents
-- Propose Foundry Tools for a given requirement
+- Propose Microsoft Foundry Tools for a given requirement
 - Propose code-first generative pages and the use of an agent feed for apps
 - Design topics for Copilot Studio, including fallback
 - Design data processing for AI models and grounding
 - Design a business process to include AI components in a Power Apps canvas app
 - Apply the Microsoft Power Platform Well-Architected Framework to intelligent application workloads
-- Determine when to use standard natural language processing, Azure conversational language understanding, or generative AI orchestration in Copilot Studio
+- Determine when to use standard natural language processing, conversational language understanding, or generative AI orchestration in Copilot Studio
 - Design agents and agent flows with Copilot Studio
 - Design prompt actions in Copilot Studio
 
@@ -161,7 +161,7 @@ solutions.
 - Design interoperability of the finance and operations agent chats to use additional knowledge sources
 - Recommend the process of adding knowledge sources to in-app help and guidance for Dynamics 365 Finance or Dynamics 365 Supply Chain Management apps
 
-## Domain 3: Deploy AI-powered business solutions (40-45%)
+## Domain 3: Deploy AI-powered business solutions (20-25%)
 
 ### Subdomain 3.1: Analyze, monitor, and tune AI-powered business solutions
 
@@ -183,7 +183,7 @@ solutions.
 
 - Design the ALM process for data used in AI models and agents
 - Design the ALM process for Copilot Studio agents, connectors, and actions
-- Design the ALM process for Microsoft Foundry agents
+- Design the ALM process for Microsoft Foundry Agents Service
 - Design the ALM process for custom AI models
 - Design the ALM process for AI in Dynamics 365 apps for finance and supply chain
 - Design the ALM process for AI in Dynamics 365 apps for customer experience and service
@@ -201,24 +201,33 @@ solutions.
 
 ## Prerequisites
 
-To become Microsoft Certified: Agentic AI Business Solutions Architect, you must earn at
-least one of the following associate-level prerequisite certifications before AB-100
-credits toward the certification:
+To become Microsoft Certified: Agentic AI Business Solutions Architect Expert, you must
+pass AB-100 and also earn at least one of the following associate-level prerequisite
+certifications. This list matches the certification page as of 2026-11-28:
 
-- Microsoft Certified: AI Agent Builder Associate
-- Microsoft Certified: Azure AI Apps and Agents Developer Associate (beta)
-- Microsoft Certified: Dynamics 365 Business Central Developer Associate
-- Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate
-- Microsoft Certified: Dynamics 365 Customer Experience Analyst Associate
-- Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate
-- Microsoft Certified: Dynamics 365 Field Service Functional Consultant Associate
-- Microsoft Certified: Dynamics 365 Finance Functional Consultant Associate
-- Microsoft Certified: Dynamics 365 Supply Chain Management Functional Consultant Associate
-- Microsoft Certified: Dynamics 365: Finance and Operations Apps Developer Associate
-- Microsoft Certified: Power Platform Functional Consultant Associate
-- Microsoft Certified: Power Platform Developer Associate
-- Microsoft Certified: Power Automate RPA Developer Associate
-- Microsoft Certified: Azure AI Engineer Associate
+- MB-330, Microsoft Certified: Dynamics 365 Supply Chain Management Functional Consultant Associate
+- PL-400, Microsoft Certified: Power Platform Developer Associate
+- MB-230, Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate
+- MB-310, Microsoft Certified: Dynamics 365 Finance Functional Consultant Associate
+- MB-500, Microsoft Certified: Dynamics 365: Finance and Operations Apps Developer Associate
+- MB-800, Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate
+- MB-820, Microsoft Certified: Dynamics 365 Business Central Developer Associate
+- AI-300, Microsoft Certified: Machine Learning Operations Engineer Associate
+- AI-103, Microsoft Certified: Azure AI Apps and Agents Developer Associate
+- AB-620, Microsoft Certified: AI Agent Builder Associate
+- AB-210, Microsoft Certified: Dynamics 365 Sales AI Consultant Associate
+- AB-410, Microsoft Certified: Intelligent Applications Builder Associate
+- AB-250, Microsoft Certified: Dynamics 365 Contact Center AI Engineer Associate
+
+**Discrepancy to watch:** on 2026-11-28 the AB-100 exam details page listed two more
+prerequisites than the certification page -- MB-280 (Dynamics 365 Customer Experience
+Analyst Associate) and PL-200 (Power Platform Functional Consultant Associate). Confirm on
+the certification page before relying on either one.
+
+Removed compared with the 2026-07-09 sync: Azure AI Engineer Associate (AI-102), Power
+Automate RPA Developer Associate, and Dynamics 365 Field Service Functional Consultant
+Associate. Candidates who planned to use one of these as their prerequisite should confirm
+eligibility with Microsoft certification support.
 
 ## Official references
 
@@ -229,26 +238,26 @@ credits toward the certification:
 - Certification page: <https://learn.microsoft.com/credentials/certifications/agentic-ai-business-solutions-architect/>
 - Exam details page: <https://learn.microsoft.com/credentials/certifications/exams/ab-100/>
 - Exam sandbox (demo the exam experience): <https://aka.ms/examdemo>
+- Practice assessment on AI Skills Navigator (sign-in required): <http://aka.ms/AB100-PA>
 - Certification renewal: <https://learn.microsoft.com/credentials/certifications/renew-your-microsoft-certification>
 - Exam scoring and score reports: <https://learn.microsoft.com/credentials/certifications/exam-scoring-reports>
 - Request accommodations: <https://learn.microsoft.com/credentials/certifications/request-accommodations>
 
 ### Prerequisite certification pages
 
-- AI Agent Builder Associate: <https://learn.microsoft.com/credentials/certifications/ai-agent-builder-associate/>
-- Azure AI Apps and Agents Developer Associate (beta): <https://learn.microsoft.com/credentials/certifications/azure-ai-apps-and-agents-developer-associate/>
-- Dynamics 365 Business Central Developer Associate: <https://learn.microsoft.com/credentials/certifications/d365-business-central-developer-associate/>
-- Dynamics 365 Business Central Functional Consultant Associate: <https://learn.microsoft.com/credentials/certifications/d365-business-central-functional-consultant-associate/>
-- Dynamics 365 Customer Experience Analyst Associate: <https://learn.microsoft.com/credentials/certifications/d365-customer-experience-analyst-associate/>
-- Dynamics 365 Customer Service Functional Consultant Associate: <https://learn.microsoft.com/credentials/certifications/d365-functional-consultant-customer-service-v3/>
-- Dynamics 365 Field Service Functional Consultant Associate: <https://learn.microsoft.com/credentials/certifications/d365-functional-consultant-field-service/>
-- Dynamics 365 Finance Functional Consultant Associate: <https://learn.microsoft.com/credentials/certifications/d365-functional-consultant-financials/>
 - Dynamics 365 Supply Chain Management Functional Consultant Associate: <https://learn.microsoft.com/credentials/certifications/d365-functional-consultant-supply-chain-management/>
-- Dynamics 365: Finance and Operations Apps Developer Associate: <https://learn.microsoft.com/credentials/certifications/d365-finance-and-operations-apps-developer-associate/>
-- Power Platform Functional Consultant Associate: <https://learn.microsoft.com/credentials/certifications/power-platform-functional-consultant-associate/>
 - Power Platform Developer Associate: <https://learn.microsoft.com/credentials/certifications/power-platform-developer-associate/>
-- Power Automate RPA Developer Associate: <https://learn.microsoft.com/credentials/certifications/power-automate-rpa-developer-associate/>
-- Azure AI Engineer Associate: <https://learn.microsoft.com/credentials/certifications/azure-ai-engineer/>
+- Dynamics 365 Customer Service Functional Consultant Associate: <https://learn.microsoft.com/credentials/certifications/d365-functional-consultant-customer-service-v3/>
+- Dynamics 365 Finance Functional Consultant Associate: <https://learn.microsoft.com/credentials/certifications/d365-functional-consultant-financials/>
+- Dynamics 365: Finance and Operations Apps Developer Associate: <https://learn.microsoft.com/credentials/certifications/d365-finance-and-operations-apps-developer-associate/>
+- Dynamics 365 Business Central Functional Consultant Associate: <https://learn.microsoft.com/credentials/certifications/d365-business-central-functional-consultant-associate/>
+- Dynamics 365 Business Central Developer Associate: <https://learn.microsoft.com/credentials/certifications/d365-business-central-developer-associate/>
+- Machine Learning Operations Engineer Associate: <https://learn.microsoft.com/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/>
+- Azure AI Apps and Agents Developer Associate: <https://learn.microsoft.com/credentials/certifications/azure-ai-apps-and-agents-developer-associate/>
+- AI Agent Builder Associate: <https://learn.microsoft.com/credentials/certifications/ai-agent-builder-associate/>
+- Dynamics 365 Sales AI Consultant Associate: <https://learn.microsoft.com/credentials/certifications/d365-sales-ai-consultant-associate/>
+- Intelligent Applications Builder Associate: <https://learn.microsoft.com/credentials/certifications/intelligent-applications-builder-associate/>
+- Dynamics 365 Contact Center AI Engineer Associate: <https://learn.microsoft.com/credentials/certifications/d365-contact-center-ai-engineer-associate/>
 
 ### Recommended Learn documentation
 
@@ -272,5 +281,6 @@ These are the documentation hubs Microsoft highlights in the AB-100 study guide 
 
 | Date | Change |
 | --- | --- |
+| 2026-11-28 | Re-synced against the Microsoft Learn study guide, which now carries "Skills measured as of November 16, 2026". **Domain weights changed:** Plan 25-30% -> **35-40%**, Design 25-30% -> **30-35%**, Deploy 40-45% -> **20-25%**. Microsoft grades three objective groups as **Minor** changes; verbatim deltas: "Foundry Tools" -> "Microsoft Foundry Tools" (Design overall AI strategy; Design AI and agents), "Azure conversational language understanding" -> "conversational language understanding", and "Microsoft Foundry agents" -> "Microsoft Foundry Agents Service" (ALM group). Audience profile is graded **No change**, but the study guide and certification page now read "Microsoft Responsible AI Standard" (the exam details page still shows the older "responsible AI guidelines" wording); this file follows the study guide. Certification renamed "...Architect Expert". Prerequisites revised to 13 on the certification page (removed AI-102, Power Automate RPA, Field Service; added AI-300, AB-210, AB-410, AB-250; AI-103 no longer beta); the exam page lists 15 (adds MB-280, PL-200). Practice assessment now available on AI Skills Navigator. Languages expanded to 13. |
 | 2026-07-09 | Re-verified against the Microsoft Learn study guide, which now carries "Skills measured as of July 22, 2026". Microsoft grades every delta as **Minor** (audience profile wording, the "Design AI and agents for business solutions" group, and the "Design the ALM process" group); both functional-group headers are marked **No change**. All skills-measured bullets and the three domain weight ranges already matched this file verbatim, so no objective text changed. Prerequisites grew from 12 to **14**: added **Azure AI Apps and Agents Developer Associate (beta)** and **AI Agent Builder Associate**. The audience-profile phrase was re-checked against the certification page and correctly remains "Microsoft responsible AI guidelines" (lowercase, not "Responsible AI Standard"). Exam facts confirmed: 100 minutes, passing score 700, Advanced (Expert), 12-month renewal, generally available. |
 | 2026-04-21 | Initial sync from Microsoft Learn study guide and certification page. Captured verbatim skills-measured bullets across all three domains, full audience profile (competencies and responsibilities), domain weight ranges (25-30% / 25-30% / 40-45%), full list of 12 prerequisite associate-level certifications, and official reference URLs. |

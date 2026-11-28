@@ -3,8 +3,8 @@
 > Exam **AB-100: Agentic AI Business Solutions Architect**.
 > Every URL below was fetched and confirmed live. Nothing here is guessed.
 >
-> **Last verified:** 2026-07-09
-> **Skills measured as of:** 2026-07-22 (per the official study guide)
+> **Last verified:** 2026-11-28
+> **Skills measured as of:** 2026-11-16 (per the official study guide)
 
 This file is the short, high-trust link index. For the long-form curated list with
 commentary, community content, and the honest gap analysis, see
@@ -42,7 +42,7 @@ believing a failure.
 | Certification overview | <https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/> | Canonical landing page. Prerequisites, renewal, exam policy. |
 | Study guide (skills measured) | <https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100> | **Canonical source of truth** for domains, weights, and change log. |
 | Study guide short link | <https://aka.ms/AB100-StudyGuide> | Microsoft's own 301 to the study guide. Safe to hand out verbally. |
-| Free practice assessment | <https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/practice/assessment> | First-party, free, unlimited attempts. Assessment ID `1815645847`. |
+| Free practice assessment | <http://aka.ms/AB100-PA> | First-party, free. As of 2026-11-28 it runs on AI Skills Navigator (sign-in required). |
 | Certification renewal (AB-100) | <https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/renew/> | AB-100-specific renewal assessment. |
 | Browse all credentials | <https://learn.microsoft.com/en-us/credentials/browse/> | Filter query strings are client-side. Cite the bare URL. |
 | Microsoft Credentials home | <https://learn.microsoft.com/en-us/credentials/> | Program home. |
@@ -51,9 +51,9 @@ believing a failure.
 
 | Item | Value |
 | --- | --- |
-| Domain 1 -- Plan AI-powered business solutions | 25-30% |
-| Domain 2 -- Design AI-powered business solutions | 25-30% |
-| Domain 3 -- Deploy AI-powered business solutions | 40-45% |
+| Domain 1 -- Plan AI-powered business solutions | 35-40% |
+| Domain 2 -- Design AI-powered business solutions | 30-35% |
+| Domain 3 -- Deploy AI-powered business solutions | 20-25% |
 | Passing score | 700 of 1000 |
 | Exam duration | 100 minutes |
 | Level | Advanced (Expert) |
@@ -176,7 +176,7 @@ Microsoft ships it as documentation only. There is no self-paced Learn path for 
 
 | Resource | URL | Cost | Standing |
 | --- | --- | --- | --- |
-| Microsoft Learn AB-100 practice assessment | <https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/practice/assessment> | Free | **Official, first-party.** Start here. |
+| AB-100 practice assessment (AI Skills Navigator) | <http://aka.ms/AB100-PA> | Free | **Official, first-party.** Start here. |
 | MeasureUp AB-100 practice test | <https://www.measureup.com/microsoft-ab-100-agentic-ai-business-solutions-architect-practice-test.html> | 99 USD | Certified partner. 102 questions, released March 2026. |
 | mindhub Pro (MeasureUp reseller) | <https://www.mindhubpro.com/microsoft-practice-test-ab-100-agentic-ai-business-solutions-architect/p/MU180-AB-100> | 99 USD | Same MeasureUp product, SKU `MU180-AB-100`. |
 
@@ -194,7 +194,7 @@ that a sharp learner will catch.
 
 Third-party practice tests on Udemy and similar sites exist for AB-100. They are
 **unofficial**, crowd-authored, carry no Microsoft validation, and may not track the
-July 22, 2026 objectives. Treat them as drill volume, never as a source of truth. This
+November 16, 2026 objectives. Treat them as drill volume, never as a source of truth. This
 repository does not link exam-dump sites.
 
 ---

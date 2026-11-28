@@ -59,12 +59,12 @@ their own tenant, and a study plan to close their remaining gaps before exam day
 
 ## Exam mapping
 
-| Hour | AB-100 Domain                                                                | Domain Weight |
-| ---- | ---------------------------------------------------------------------------- | ------------- |
-| 1    | Plan AI-powered business solutions (Subdomains 1.1, 1.2, 1.3)                | 25-30%        |
-| 2    | Design AI-powered business solutions (Subdomains 2.1, 2.2, 2.3)              | 25-30%        |
-| 3    | Deploy -- analyze, monitor, tune, test, and ALM (Subdomains 3.1, 3.2, 3.3)   | ~20-25%       |
-| 4    | Deploy -- responsible AI, security, governance, risk, compliance (3.4) + exam mastery | ~20-25% |
+| Hour | AB-100 Domain                                                                         | Domain Weight  |
+| ---- | ------------------------------------------------------------------------------------- | -------------- |
+| 1    | Plan AI-powered business solutions (Subdomains 1.1, 1.2, 1.3)                         | 35-40%         |
+| 2    | Design AI-powered business solutions (Subdomains 2.1, 2.2, 2.3)                       | 30-35%         |
+| 3    | Deploy -- analyze, monitor, tune, test, and ALM (Subdomains 3.1, 3.2, 3.3)            | part of 20-25% |
+| 4    | Deploy -- responsible AI, security, governance, risk, compliance (3.4) + exam mastery | part of 20-25% |
 
 See [`./ab100-exam-objectives.md`](./ab100-exam-objectives.md) for the canonical, verbatim
 Microsoft Learn skills-measured list. The hour-by-hour mapping below shows where each
@@ -87,7 +87,7 @@ between live sessions to deepen any topic introduced during an hour.
 | 3 | [8. Monitor, analyze, tune](./learning-paths/architect-agentic-ai/08-monitor-analyze-tune.md), [9. Manage testing](./learning-paths/architect-agentic-ai/09-manage-testing.md), [10. Design ALM process](./learning-paths/architect-agentic-ai/10-design-alm-process.md) | Deploy AI-powered business solutions: operations, testing strategy, and ALM across data, agents, connectors, and custom models. |
 | 4 | [11. Responsible AI security and governance](./learning-paths/architect-agentic-ai/11-responsible-ai-governance.md) | Deploy AI-powered business solutions: responsible AI, security, governance, risk, and compliance. |
 
-## Hour 1 -- Plan AI Solutions (Domain 1, 25-30%)
+## Hour 1 -- Plan AI Solutions (Domain 1, 35-40%)
 
 ### Learning objectives
 
@@ -141,7 +141,7 @@ decision and ROI memo for an AI use case in your own tenant. Submit a single pag
 names the chosen platform, the grounding data plan, and the build-buy-extend
 justification.
 
-## Hour 2 -- Design AI Solutions (Domain 2, 25-30%)
+## Hour 2 -- Design AI Solutions (Domain 2, 30-35%)
 
 ### Learning objectives
 
@@ -195,7 +195,7 @@ chain) and propose the prebuilt AI features and Microsoft 365 Copilot orchestrat
 satisfy a user story you bring from your own organization. Justify each choice in one or
 two sentences.
 
-## Hour 3 -- Deploy AI Solutions: operations, testing, ALM (Domain 3, ~20-25%)
+## Hour 3 -- Deploy AI Solutions: operations, testing, ALM (Domain 3, part of 20-25%)
 
 **Live demo stack:** [`../src/`](../src/) -- Foundry agent + MCP + ACA + APIM. See
 [`../src/README.md`](../src/README.md) for the five-command demo and teardown.
@@ -252,7 +252,7 @@ For an existing agent in your tenant (or the demo Foundry agent that fronts the
 source control, deployment tooling, test stages, and the monitoring KPIs you will track
 in production.
 
-## Hour 4 -- Security, Governance, Responsible AI, and Exam Mastery (Domain 3 subset, ~20-25%)
+## Hour 4 -- Security, Governance, Responsible AI, and Exam Mastery (Domain 3 subset, part of 20-25%)
 
 **Bridge from Hour 3:** layer `validate-jwt`, named-values-from-Key-Vault,
 `azure-openai-token-limit`, and Defender for APIs onto the Hour 3 [`../src/`](../src/)

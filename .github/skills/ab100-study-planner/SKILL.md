@@ -21,9 +21,9 @@ description: Generates a personalized AB-100 study plan based on the user's self
 
    | Domain | Exam Weight |
    | --- | --- |
-   | Plan AI-powered business solutions | 25-30% |
-   | Design AI-powered business solutions | 25-30% |
-   | Deploy AI-powered business solutions | 40-45% |
+   | Plan AI-powered business solutions | 35-40% |
+   | Design AI-powered business solutions | 30-35% |
+   | Deploy AI-powered business solutions | 20-25% |
 
 2. **Offer optional finer-grained confidence ratings.** The Deploy domain carries the most weight and has four subdomains. If the user wants a more targeted plan, offer to rate each subdomain separately:
 

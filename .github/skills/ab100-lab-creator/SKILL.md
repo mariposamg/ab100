@@ -34,9 +34,9 @@ Default authoring tools: Copilot Studio (UI or YAML), Microsoft Foundry portal, 
 
 | Domain | Weight |
 | --- | --- |
-| Plan AI-powered business solutions | 25-30% |
-| Design AI-powered business solutions | 25-30% |
-| Deploy AI-powered business solutions | 40-45% |
+| Plan AI-powered business solutions | 35-40% |
+| Design AI-powered business solutions | 30-35% |
+| Deploy AI-powered business solutions | 20-25% |
 
 ## Style and word usage
 

@@ -82,12 +82,9 @@ on 2026-04-29.
   (Plan 25--30%, Design 25--30%, Deploy 40--45%) and the bulleted sub-skills
   under each domain. Short link: https://aka.ms/AB100-StudyGuide
 - [Microsoft Certified: Agentic AI Business Solutions Architect (credential page)](https://learn.microsoft.com/credentials/certifications/agentic-ai-business-solutions-architect/) --
-  audience profile, 12-month renewal cadence, and the 12 qualifying
-  associate-level prerequisites (Dynamics 365 Business Central, Customer
-  Experience Analyst, Customer Service, Field Service, Finance, Supply Chain
-  Management, Finance and Operations Apps Developer, Power Platform Functional
-  Consultant, Power Platform Developer, Power Automate RPA Developer, and
-  Azure AI Engineer Associate).
+  audience profile, 12-month renewal cadence, and the qualifying
+  associate-level prerequisites (13 as of 2026-11-28; see
+  [`ab100-exam-objectives.md`](ab100-exam-objectives.md#prerequisites)).
 - [Exam sandbox (demo the exam UI)](https://go.microsoft.com/fwlink/?linkid=2226877) --
   interactive preview of the Pearson VUE question formats (multiple choice,
   case study, drag-and-drop, hot area, scenario-based).
@@ -272,11 +269,10 @@ target AB-100.
   the assessment-only SKU for the same item bank.
 - [MeasureUp AB-100 on MindHub Pro](https://www.mindhubpro.com/microsoft-practice-test-ab-100-agentic-ai-business-solutions-architect/p/MU180-AB-100) --
   alternate reseller for the same MeasureUp product.
-- [Microsoft Learn practice assessment](https://learn.microsoft.com/credentials/certifications/practice-assessments-for-microsoft-certifications) --
-  the FREE official practice assessment hub. As of 2026-04-21, AB-100 is not
-  yet listed here. Microsoft states the practice assessment "is not currently
-  available" and is typically published within eight weeks of an exam's
-  transition out of beta. Check back periodically.
+- [AB-100 practice assessment on AI Skills Navigator](http://aka.ms/AB100-PA) --
+  the FREE official practice assessment, available as of 2026-11-28. Sign in to
+  AI Skills Navigator, open the certification page, and launch the Practice
+  Assessment.
 
 Warning: A large number of sites advertise "real AB-100 exam questions",
 "actual dumps", or "pass-guaranteed" leaks. Using them violates the Microsoft
@@ -436,12 +432,12 @@ rationale.
 
 ## Related Microsoft AI certifications (prerequisites and context)
 
-The 12 qualifying prerequisites for AB-100 are listed on the credential page
+The qualifying prerequisites for AB-100 (13 as of 2026-11-28) are listed on the credential page
 above. These are the most commonly relevant for AB-100 candidates:
 
 - [Microsoft Certified: Azure AI Engineer Associate (AI-102)](https://learn.microsoft.com/credentials/certifications/azure-ai-engineer/) --
-  the most technical prerequisite; closest overlap with Microsoft Foundry
-  content.
+  closest overlap with Microsoft Foundry content. **NO LONGER** a qualifying
+  AB-100 prerequisite as of the 2026-11-16 update; kept here for context.
 - [AI-102 study guide](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-102) --
   as of December 23, 2025, AI-102 terminology was updated to "Microsoft
   Foundry" (from "Azure AI Foundry"). Review the change log before studying.
@@ -465,11 +461,8 @@ above. These are the most commonly relevant for AB-100 candidates:
 
 As of 2026-04-21:
 
-- Microsoft has NOT published the free official practice assessment for AB-100 at
-  <https://learn.microsoft.com/credentials/certifications/practice-assessments-for-microsoft-certifications>.
-  Microsoft indicates it typically ships within 8 weeks after general
-  availability. AB-100 reached GA in January 2026, so the assessment is
-  overdue and may still appear.
+- Update 2026-11-28: the free official practice assessment is now available on
+  AI Skills Navigator (<http://aka.ms/AB100-PA>).
 - No Pluralsight, LinkedIn Learning, Coursera, or edX course is dedicated to
   AB-100. Tim Warner's O'Reilly Live course is currently the only named
   instructor-led course besides the official Microsoft AB-100T00-A

@@ -28,9 +28,9 @@ Two MWSG conventions overridden by WWL for exam items:
 
 | Domain | Weight |
 | --- | --- |
-| Plan AI-powered business solutions | 25-30% |
-| Design AI-powered business solutions | 25-30% |
-| Deploy AI-powered business solutions | 40-45% |
+| Plan AI-powered business solutions | 35-40% |
+| Design AI-powered business solutions | 30-35% |
+| Deploy AI-powered business solutions | 20-25% |
 
 Pull specific objectives from `docs/ab100-exam-objectives.md`. If that file is unavailable, query the Microsoft Learn MCP for the AB-100 study guide.
 

@@ -456,12 +456,12 @@ Sources:
 ## Frequently asked questions
 
 **Q: Does AB-100 require a prerequisite certification?**
-A: No. The AB-100 study guide lists no required prerequisite exam.
-Microsoft recommends several associate-level background areas
-(Copilot Studio, Microsoft Foundry, Microsoft Power Platform,
-Dynamics 365, and generative AI fundamentals) as preparation, but
-none is a gate. See the
-[AB-100 study guide](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ab-100).
+A: Yes, for the certification. You can sit AB-100 without one, but the
+Agentic AI Business Solutions Architect Expert certification is issued only
+after you also hold at least one qualifying associate-level certification.
+The current list is in [`ab100-exam-objectives.md`](ab100-exam-objectives.md#prerequisites)
+and on the
+[certification page](https://learn.microsoft.com/credentials/certifications/agentic-ai-business-solutions-architect/).
 
 **Q: What is the passing score for AB-100?**
 A: 700 on a 1 to 1,000 scaled score. This matches every other
