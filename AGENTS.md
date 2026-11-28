@@ -33,9 +33,9 @@ product behavior, licensing, or certification policy. If the fact cannot be veri
 
 Microsoft publishes three AB-100 domains:
 
-- Plan AI-powered business solutions: 25-30%.
-- Design AI-powered business solutions: 25-30%.
-- Deploy AI-powered business solutions: 40-45%.
+- Plan AI-powered business solutions: 35-40%.
+- Design AI-powered business solutions: 30-35%.
+- Deploy AI-powered business solutions: 20-25%.
 
 This course deliberately splits the Deploy domain across two hours:
 

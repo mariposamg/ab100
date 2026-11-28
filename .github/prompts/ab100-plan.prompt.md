@@ -24,7 +24,7 @@ Use the **ab100-study-planner** skill for workflow, output format, and delivery 
 ## Reminders
 
 - Treat Unknown as Weak. Cover all three domains.
-- Within equal confidence levels, sort by weight (Deploy 40-45% first).
+- Within equal confidence levels, sort by weight (Plan 35-40% first).
 - If exam date and weekly hours are both provided, include a feasibility check.
 - Surface the AB-100 prerequisite reminder.
 - Do not invent Learn URLs.

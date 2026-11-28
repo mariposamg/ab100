@@ -37,7 +37,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This module aligns to the **Deploy AI-powered business solutions** domain (40-45%) and supports the
+This module aligns to the **Deploy AI-powered business solutions** domain (20-25%) and supports the
 operations and observability bullets: monitor, analyze, and tune agent performance; interpret telemetry;
 act on user feedback. Together with module 9 (testing) and module 10 (ALM), it covers the operational half
 of Deploy that Tim teaches in course hour 3.

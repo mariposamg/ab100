@@ -37,7 +37,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This module aligns to the **Deploy AI-powered business solutions** domain (40-45%) and is a direct match for
+This module aligns to the **Deploy AI-powered business solutions** domain (20-25%) and is a direct match for
 the "Design the ALM process for Copilot Studio agents, connectors, and actions" and "Design the ALM process
 for Microsoft Foundry agents" objectives. Each unit corresponds to a discrete component the architect must
 manage across environments: data, agents, connectors, actions, custom models, and the Dynamics 365

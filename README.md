@@ -27,12 +27,12 @@ This repo has **three sides**:
 
 ## Course overview
 
-| Hour | Theme                        | AB-100 Domain                                   |
-| ---- | ---------------------------- | ----------------------------------------------- |
-| 1    | Plan AI Solutions            | Plan AI-powered business solutions (25-30%)     |
-| 2    | Design AI Solutions          | Design AI-powered business solutions (25-30%)   |
-| 3    | Deploy AI Solutions          | Deploy -- implementation & operations (~20-25%) |
-| 4    | Security & Exam Mastery      | Deploy -- security & governance (~20-25%)       |
+| Hour | Theme                   | AB-100 Domain                                          |
+| ---- | ----------------------- | ------------------------------------------------------ |
+| 1    | Plan AI Solutions       | Plan AI-powered business solutions (35-40%)            |
+| 2    | Design AI Solutions     | Design AI-powered business solutions (30-35%)          |
+| 3    | Deploy AI Solutions     | Deploy -- implementation & operations (part of 20-25%) |
+| 4    | Security & Exam Mastery | Deploy -- security & governance (part of 20-25%)       |
 
 ## Prerequisites
 
@@ -122,23 +122,23 @@ ab100/
 
 Requirements analysis, AI strategy on the Cloud Adoption Framework, multi-agent platform
 selection across Microsoft 365 Copilot, Microsoft Copilot Studio, and Microsoft Foundry,
-plus ROI and build-buy-extend analysis. Maps to AB-100 Domain 1 (25-30%). See
-[Hour 1 in the course plan](docs/course-plan-april-2026.md#hour-1----plan-ai-solutions-domain-1-25-30).
+plus ROI and build-buy-extend analysis. Maps to AB-100 Domain 1 (35-40%). See
+[Hour 1 in the course plan](docs/course-plan-april-2026.md#hour-1----plan-ai-solutions-domain-1-35-40).
 
 ### Hour 2: Design AI Solutions
 
 Task, autonomous, and prompt-and-response agents, Microsoft Copilot Studio topics and
 agent flows, Microsoft Foundry Tools, MCP and A2A extensibility, Computer Use, voice
 mode, and Microsoft Power Platform Well-Architected Framework alignment for intelligent
-workloads. Maps to AB-100 Domain 2 (25-30%). See
-[Hour 2 in the course plan](docs/course-plan-april-2026.md#hour-2----design-ai-solutions-domain-2-25-30).
+workloads. Maps to AB-100 Domain 2 (30-35%). See
+[Hour 2 in the course plan](docs/course-plan-april-2026.md#hour-2----design-ai-solutions-domain-2-30-35).
 
 ### Hour 3: Deploy AI Solutions
 
 Monitoring and telemetry interpretation, agent testing strategy, and ALM for agents,
 connectors, custom models, and Dynamics 365 AI. Live demo materializes as the
 Foundry-agent-as-MCP-server stack in [`src/`](src/). Maps to AB-100 Domain 3
-implementation & operations subset (~20-25%).
+implementation & operations subset (part of the 20-25% Deploy domain).
 
 ### Hour 4: Security & Exam Mastery
 
@@ -146,7 +146,8 @@ AI security, governance, prompt manipulation defense, data residency, audit trai
 Responsible AI review, plus AB-100 exam logistics, item formats, and final-week study
 plan. Builds on the Hour 3 POC by layering `validate-jwt`, named-values-from-Key-Vault,
 `azure-openai-token-limit`, and Defender for APIs on the same artifact. Maps to AB-100
-Domain 3 security & governance subset (~20-25%) plus exam readiness.
+Domain 3 security & governance subset (part of the 20-25% Deploy domain) plus exam
+readiness.
 
 ## Course schedule
 

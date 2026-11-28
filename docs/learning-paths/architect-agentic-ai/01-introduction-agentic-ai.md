@@ -40,7 +40,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This module aligns to the **Plan AI-powered business solutions** domain (25-30%). It seeds the
+This module aligns to the **Plan AI-powered business solutions** domain (35-40%). It seeds the
 "Plan an architecture for AI-powered business solutions" and "Identify Microsoft technologies and tools that
 support AI-powered business solutions" objectives, and orients learners to the architect's framing role
 before deeper Plan-domain work in modules 2 through 4.

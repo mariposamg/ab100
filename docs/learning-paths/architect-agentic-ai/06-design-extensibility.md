@@ -38,7 +38,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This module aligns to the **Design AI-powered business solutions** domain (25-30%) and is the primary source
+This module aligns to the **Design AI-powered business solutions** domain (30-35%) and is the primary source
 of AB-100 content on extensibility surfaces: custom Microsoft Foundry models, MCP-based tool calling,
 Computer Use, reasoning, voice mode, and Microsoft 365 Copilot extensibility through Microsoft Teams and
 SharePoint. AB-100 explicitly tests working knowledge of MCP, so unit 5 is high priority.

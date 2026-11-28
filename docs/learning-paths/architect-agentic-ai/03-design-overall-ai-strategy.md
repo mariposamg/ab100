@@ -47,7 +47,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This is the heaviest **Plan AI-powered business solutions** module (Plan domain, 25-30%). It directly maps
+This is the heaviest **Plan AI-powered business solutions** module (Plan domain, 35-40%). It directly maps
 to "Implement the AI adoption process from the Cloud Adoption Framework for Azure", "Include the elements of
 the Microsoft AI Center of Excellence", and "Determine when to build custom agents, extend Microsoft 365
 Copilot, or use prebuilt agents". Several units (6, 7, 8, 9, 10, 11, 12, 17) also reach forward into the

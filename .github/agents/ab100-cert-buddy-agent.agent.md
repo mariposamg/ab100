@@ -53,9 +53,9 @@ For mixed requests, split the work and apply the correct skill to each section.
 
 | Domain | Weight |
 | --- | --- |
-| Plan AI-powered business solutions | 25-30% |
-| Design AI-powered business solutions | 25-30% |
-| Deploy AI-powered business solutions | 40-45% |
+| Plan AI-powered business solutions | 35-40% |
+| Design AI-powered business solutions | 30-35% |
+| Deploy AI-powered business solutions | 20-25% |
 
 When the user does not specify a domain, pick one weighted by exam percentage and state it. Pull specific objectives from `docs/ab100-exam-objectives.md`.
 

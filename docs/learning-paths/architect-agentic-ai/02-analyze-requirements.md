@@ -35,7 +35,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This module aligns to the **Plan AI-powered business solutions** domain (25-30%). It supports the
+This module aligns to the **Plan AI-powered business solutions** domain (35-40%). It supports the
 "Analyze requirements for AI-powered business solutions" objective, including assessing where agents add
 measurable business value and reviewing grounding data quality before any architectural decision.
 

@@ -35,7 +35,7 @@ After completing this module, you will be able to:
 
 ## AB-100 mapping
 
-This module aligns to the **Plan AI-powered business solutions** domain (25-30%). It directly maps to
+This module aligns to the **Plan AI-powered business solutions** domain (35-40%). It directly maps to
 "Evaluate the costs and benefits of an AI-powered business solution" including ROI, TCO, and the
 build-buy-extend decision, and to "Implement a model router" as a cost and performance lever. The
 build-buy-extend decision is a recurring AB-100 exam scenario.
